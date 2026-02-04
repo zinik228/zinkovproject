@@ -1,0 +1,62 @@
+{
+    "discount": {
+        "name": "\u0410\u043a\u0446\u0438\u0438 \u0438 \u0441\u043a\u0438\u0434\u043a\u0438",
+        "image": "img\/actions.webp"
+    },
+    "pneumatic_rifles": {
+        "name": "\u041f\u043d\u0435\u0432\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0432\u0438\u043d\u0442\u043e\u0432\u043a\u0438",
+        "image": "img\/100.jpg"
+    },
+    "first_rifle": {
+        "name": "\u041f\u0435\u0440\u0432\u043e\u0435 \u0440\u0443\u0436\u044c\u0435",
+        "image": "img\/2900.jpg"
+    },
+    "second_rifle": {
+        "name": "\u0412\u0442\u043e\u0440\u043e\u0435 \u0440\u0443\u0436\u044c\u0435",
+        "image": "img\/3300.jpg"
+    },
+    "smoothbore": {
+        "name": "\u0413\u043b\u0430\u0434\u043a\u043e\u0441\u0442\u0432\u043e\u043b\u044c\u043d\u043e\u0435 \u043e\u0440\u0443\u0436\u0438\u0435",
+        "image": "img\/400.jpg"
+    },
+    "smoothbore_ammo": {
+        "name": "\u041f\u0430\u0442\u0440\u043e\u043d\u044b \u0434\u043b\u044f \u0433\u043b\u0430\u0434\u043a\u043e\u0441\u0442\u0432\u043e\u043b\u044c\u043d\u043e\u0433\u043e",
+        "image": "img\/900.jpg"
+    },
+    "rifled_ammo": {
+        "name": "\u041f\u0430\u0442\u0440\u043e\u043d\u044b \u0434\u043b\u044f \u043d\u0430\u0440\u0435\u0437\u043d\u043e\u0433\u043e",
+        "image": "img\/1000.jpg"
+    },
+    "traumatic_ammo": {
+        "name": "\u0422\u0440\u0430\u0432\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043f\u0430\u0442\u0440\u043e\u043d\u044b",
+        "image": "img\/1100.jpg"
+    },
+    "pneumatic_consumables": {
+        "name": "\u0420\u0430\u0441\u0445\u043e\u0434\u043d\u044b\u0435 \u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u044b \u0434\u043b\u044f \u043f\u043d\u0435\u0432\u043c\u0430\u0442\u0438\u043a\u0438",
+        "image": "img\/1300.jpg"
+    },
+    "holsters": {
+        "name": "\u0427\u0435\u0445\u043b\u044b \u0438 \u043a\u043e\u0431\u0443\u0440\u044b \u0434\u043b\u044f \u043e\u0440\u0443\u0436\u0438\u044f",
+        "image": "img\/1600.jpg"
+    },
+    "weapon_care": {
+        "name": "\u0423\u0445\u043e\u0434 \u0437\u0430 \u043e\u0440\u0443\u0436\u0438\u0435\u043c",
+        "image": "img\/1700.jpg"
+    },
+    "gear": {
+        "name": "\u0421\u043d\u0430\u0440\u044f\u0436\u0435\u043d\u0438\u0435",
+        "image": "img\/1800.jpg"
+    },
+    "optics": {
+        "name": "\u041e\u043f\u0442\u0438\u043a\u0430 \u0438 \u043f\u0440\u0438\u0446\u0435\u043b\u044b",
+        "image": "img\/2300.jpg"
+    },
+    "service_weapons": {
+        "name": "\u0421\u043b\u0443\u0436\u0435\u0431\u043d\u043e\u0435 \u043e\u0440\u0443\u0436\u0438\u0435",
+        "image": "img\/2100.jpg"
+    },
+    "airsoft": {
+        "name": "\u0421\u0442\u0440\u0430\u0439\u043a\u0431\u043e\u043b",
+        "image": "img\/6800.jpg"
+    }
+}
